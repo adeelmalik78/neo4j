@@ -1,0 +1,4 @@
+runme.sh
+.liquibase/
+.DS_Store
+reports/
